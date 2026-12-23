@@ -23,7 +23,7 @@ PSP 的物理地址空间大小为 512 MiB，覆盖 0x00000000 – 0x1FFFFFFF.
 
 | 虚拟地址范围 | MIPS 地址段 | PSP 常用名称 | 是否经过 CPU 缓存 | 访问权限 | CPU |
 |---|---|---|---|---|---|
-| `0x00000000–0x3FFFFFFF` | KUSEG | KU0 | Cached | User / Kernel |SC（TODO）|
+| `0x00000000–0x3FFFFFFF` | KUSEG | KU0 | Cached | User / Kernel |SC/ME|
 | `0x40000000–0x7FFFFFFF` | KUSEG | KU1 | Uncached | User / Kernel |SC/ME|
 | `0x80000000–0x9FFFFFFF` | KSEG0 | K0 | Cached | Kernel |SC/ME|
 | `0xA0000000–0xBFFFFFFF` | KSEG1 | K1 | Uncached | Kernel |SC/ME|
